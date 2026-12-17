@@ -3,7 +3,7 @@ import 'package:provider/provider.dart';
 import '../../../../core/Theme/app_system_ui.dart';
 import '../../../../core/constants/constants.dart';
 import '../../../../core/helper_function/helper_function.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../../../core/widgets/logo_widget.dart';
 import '../providers/splash_provider.dart';
 

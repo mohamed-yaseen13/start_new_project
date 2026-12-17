@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../features/language/presentation/providers/language_provider.dart';
 
 class SeeAllWidget extends StatelessWidget {
