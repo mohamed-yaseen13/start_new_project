@@ -1,6 +1,5 @@
-import 'package:start_new_project/core/constants/constants.dart';
-
 import '../../features/language/presentation/providers/language_provider.dart';
+import '../constants/constants.dart';
 import 'extensions.dart';
 
 final RegExp emailValid = RegExp(
